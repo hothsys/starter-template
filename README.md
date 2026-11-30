@@ -1,4 +1,6 @@
 > **Template.** Copy this file to a repo's `README.md` and replace the examples. Anything in `code` style below is an example path to swap for that repo's real file, so it is not a live link here. Delete this note after copying.
+>
+> **New repo setup:** after copying, create the org's standard issue labels in the new repo by running Section C of the [Chief setup script](https://github.com/hgosalia/team/blob/main/chief-of-staff/setup-commands.sh) for that repo. Labels that already exist are left unchanged.
 
 <!-- Logo (optional): put this above the project name, centered, using the repo's own logo file:
 <p align="center">

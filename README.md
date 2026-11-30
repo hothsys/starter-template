@@ -1,6 +1,6 @@
 > **Template.** Copy this file to a repo's `README.md` and replace the examples. Anything in `code` style below is an example path to swap for that repo's real file, so it is not a live link here. Delete this note after copying.
 >
-> **New repo setup:** after copying, create the org's standard issue labels in the new repo (replace `OWNER/REPO`):
+> **New repo setup:** after copying, create the org's standard issue labels in the new repo. Paste this block into a terminal with `OWNER/REPO` replaced:
 >
 >     gh label create "status:ready"       --repo OWNER/REPO --color 0E8A16 --description "Clear and ready to start"
 >     gh label create "status:in-progress" --repo OWNER/REPO --color BF8700 --description "A cook is working on it"
@@ -11,9 +11,9 @@
 >     gh label create "risk:low"           --repo OWNER/REPO --color 56A66B --description "Easy to undo, small"
 >     gh label create "risk:medium"        --repo OWNER/REPO --color D18B00 --description "Normal feature work"
 >     gh label create "risk:high"          --repo OWNER/REPO --color 8B1A1A --description "Auth, money, data, CI"
->     gh label create "no-chief"           --repo OWNER/REPO --color CCCCCC --description "Admiral Worlock's gate ignores this PR"
+>     gh label create "no-chief"           --repo OWNER/REPO --color CCCCCC --description "Automation ignores this PR"
 >
-> Existing labels are left unchanged: each command just reports "already exists" and moves on.
+> Labels that already exist just report "already exists" and stay unchanged.
 
 <!-- Logo (optional): put this above the project name, centered, using the repo's own logo file:
 <p align="center">

@@ -1,6 +1,19 @@
 > **Template.** Copy this file to a repo's `README.md` and replace the examples. Anything in `code` style below is an example path to swap for that repo's real file, so it is not a live link here. Delete this note after copying.
 >
-> **New repo setup:** after copying, create the org's standard issue labels in the new repo by running Section C of the [Chief setup script](https://github.com/hgosalia/team/blob/main/chief-of-staff/setup-commands.sh) for that repo. Labels that already exist are left unchanged.
+> **New repo setup:** after copying, create the org's standard issue labels in the new repo (replace `OWNER/REPO`):
+>
+>     gh label create "status:ready"       --repo OWNER/REPO --color 0E8A16 --description "Clear and ready to start"
+>     gh label create "status:in-progress" --repo OWNER/REPO --color BF8700 --description "A cook is working on it"
+>     gh label create "status:in-review"   --repo OWNER/REPO --color 0969DA --description "PR is being checked"
+>     gh label create "needs-human"        --repo OWNER/REPO --color CF222E --description "A human decision is needed"
+>     gh label create "agent:mindfazer"    --repo OWNER/REPO --color 8250DF --description "Owned by Mindfazer"
+>     gh label create "agent:vetch"        --repo OWNER/REPO --color D1478B --description "Owned by Vetch"
+>     gh label create "risk:low"           --repo OWNER/REPO --color 56A66B --description "Easy to undo, small"
+>     gh label create "risk:medium"        --repo OWNER/REPO --color D18B00 --description "Normal feature work"
+>     gh label create "risk:high"          --repo OWNER/REPO --color 8B1A1A --description "Auth, money, data, CI"
+>     gh label create "no-chief"           --repo OWNER/REPO --color CCCCCC --description "Admiral Worlock's gate ignores this PR"
+>
+> Existing labels are left unchanged: each command just reports "already exists" and moves on.
 
 <!-- Logo (optional): put this above the project name, centered, using the repo's own logo file:
 <p align="center">

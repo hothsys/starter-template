@@ -12,6 +12,7 @@
 >     gh label create "risk:medium"        --repo OWNER/REPO --color D18B00 --description "Normal feature work"
 >     gh label create "risk:high"          --repo OWNER/REPO --color 8B1A1A --description "Auth, money, data, CI"
 >     gh label create "no-chief"           --repo OWNER/REPO --color CCCCCC --description "Automation ignores this PR"
+>     gh label create "no-summary"         --repo OWNER/REPO --color EDEDED --description "Skip the automatic PR summary"
 >
 > Labels that already exist just report "already exists" and stay unchanged.
 

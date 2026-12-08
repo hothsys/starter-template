@@ -2,12 +2,7 @@
 >
 > **New repo setup:** after copying, create the org's standard issue labels in the new repo. Paste this block into a terminal with `OWNER/REPO` replaced:
 >
->     gh label create "status:ready"       --repo OWNER/REPO --color 0E8A16 --description "Clear and ready to start"
->     gh label create "status:in-progress" --repo OWNER/REPO --color BF8700 --description "A cook is working on it"
->     gh label create "status:in-review"   --repo OWNER/REPO --color 0969DA --description "PR is being checked"
 >     gh label create "needs-human"        --repo OWNER/REPO --color CF222E --description "A human decision is needed"
->     gh label create "agent:mindfazer"    --repo OWNER/REPO --color 8250DF --description "Owned by Mindfazer"
->     gh label create "agent:vetch"        --repo OWNER/REPO --color D1478B --description "Owned by Vetch"
 >     gh label create "risk:low"           --repo OWNER/REPO --color 56A66B --description "Easy to undo, small"
 >     gh label create "risk:medium"        --repo OWNER/REPO --color D18B00 --description "Normal feature work"
 >     gh label create "risk:high"          --repo OWNER/REPO --color 8B1A1A --description "Auth, money, data, CI"

@@ -1,0 +1,15 @@
+name: ci-rerun
+# Thin caller: the job body lives in hothsys/.github (reusable-ci-rerun.yml).
+# Re-runs a cancelled CI run once (a runner capacity problem ends as cancelled).
+# Keep the list below in step with the repo's CI workflow names.
+on:
+  workflow_run:
+    workflows: ["Tests", "Lint"]
+    types: [completed]
+
+permissions:
+  actions: write
+
+jobs:
+  rerun:
+    uses: hothsys/.github/.github/workflows/reusable-ci-rerun.yml@v3

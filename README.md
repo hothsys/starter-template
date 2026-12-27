@@ -11,6 +11,8 @@
 >
 > Labels that already exist just report "already exists" and stay unchanged.
 >
+> **CI re-runs:** `.github/workflows/ci-rerun.yml` re-runs a cancelled CI run once. Keep its `workflows:` list in step with the new repo's CI workflow names (default `Tests`, `Lint`).
+>
 > **New public app repo: protect release tags before the first release.** On GitHub Free, set this up in each new public app repository, not in the starter template.
 >
 > 1. In the new repo, open **Settings → Rules → Rulesets → New ruleset → New tag ruleset**. Name it `Release tags`.

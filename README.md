@@ -18,7 +18,7 @@
 > 1. In the new repo, open **Settings → Rules → Rulesets → New ruleset → New tag ruleset**. Name it `Release tags`.
 > 2. Under **Target tags**, choose **Add a target → Include by pattern** and enter `v*`.
 > 3. Under **Tag protections**, check **Restrict creations**. Uncheck **Restrict deletions** (on by default), leave **Restrict updates** off, and keep **Block force pushes** on.
-> 4. Under **Bypass list → Add bypass**, add `hgosalia` and the **Admiral Worlock** GitHub App. Set both to **Always allow**. Do not add broader roles or any other bypass actors.
+> 4. Under **Bypass list → Add bypass**, add the **The Council** team and the **Admiral Worlock** GitHub App. Set both to **Always allow**. Add the team, since the picker may not offer individual users. Do not add broader roles or any other bypass actors.
 > 5. Set **Enforcement status** to **Active**, then click **Create**.
 
 <!-- Logo (optional): put this above the project name, centered, using the repo's own logo file:
